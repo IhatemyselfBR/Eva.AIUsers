@@ -1,17 +1,18 @@
-Eva.AIUsers
+# Eva.AIUsers
 
 Cliente remoto da Eva AI para Termux.
 
-Instalação
+## Instalação
 
-Instale Python no Termux:
+Instale Python e Git no Termux:
 
+```bash
 pkg update -y
-pkg install python -y
+pkg install python git -y
 
 Clone o repositório:
 
-git clone https://github.com/SEUUSUARIO/Eva.AIUsers.git
+git clone https://github.com/IhatemyselfBR/Eva.AIUsers.git
 
 Entre na pasta:
 
@@ -19,7 +20,7 @@ cd Eva.AIUsers
 
 Execute:
 
-python ky2.py
+python Eva.py
 
 Como usar
 
